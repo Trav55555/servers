@@ -26,6 +26,7 @@
 - Use UPPER_CASE for constants
 - Use kebab-case for file names and registered tools, prompts, and resources.
 - Use verbs for tool names, e.g., `get-annotated-message` instead of `annotated-message`
+- Commit frequently — make small, atomic commits after each logical unit of work
 
 ## Extending the Server
 
